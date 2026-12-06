@@ -14,9 +14,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract Android project
+      - name: Extract Android REV30 project
         run: |
-          unzip -q FUEL_CONTROL_HDR_ANDROID_PROJECT.zip -d extracted
+          rm -rf extracted
+          unzip -q FUEL_CONTROL_HDR_ANDROID_REV30_PROJECT.zip -d extracted
           cp -a extracted/FUEL_CONTROL_HDR_ANDROID/. .
           rm -rf extracted
 
@@ -37,5 +38,6 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: FUEL-CONTROL-HDR-APK
+          name: FUEL-CONTROL-HDR-REV30-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+
