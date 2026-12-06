@@ -17,7 +17,7 @@ jobs:
       - name: Extract Android REV30 project
         run: |
           rm -rf extracted
-          unzip -q FUEL_CONTROL_HDR_ANDROID_REV30_PROJECT.zip -d extracted
+          unzip -q FUEL_CONTROL_HDR_ANDROID_REV31_PROJECT.zip -d extracted
           cp -a extracted/FUEL_CONTROL_HDR_ANDROID/. .
           rm -rf extracted
 
